@@ -42,9 +42,53 @@ Please see [Research](https://ekremekc.github.io/portfolio/) page to find out wh
   }
 </style>
 
-<div class="calendar-container">
+<!-- <div class="calendar-container">
   <iframe 
-    src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Asia%2FRiyadh&mode=week&showPrint=0&showCalendars=0&hl=en&src=YzQ4OTdhNTM4ZDY5YWFhOTllOGE5M2E2ZDMwODZmYTYwMmVlMzFiOTkzZTMwY2MxNzNiYzQyYjVjNGZlYWQwNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4tZ2Iuc2F1ZGlhcmFiaWFuI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%23d81b60&color=%234285f4" 
+    src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FIstanbul&mode=week&showPrint=0&showCalendars=0&hl=en&src=YzQ4OTdhNTM4ZDY5YWFhOTllOGE5M2E2ZDMwODZmYTYwMmVlMzFiOTkzZTMwY2MxNzNiYzQyYjVjNGZlYWQwNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4tZ2Iuc2F1ZGlhcmFiaWFuI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%23d81b60&color=%234285f4" 
+    frameborder="0" 
+    scrolling="no">
+  </iframe>
+</div> -->
+
+<style>
+  /* Default desktop view */
+  .calendar-desktop {
+    display: block;
+  }
+  .calendar-mobile {
+    display: none;
+  }
+
+  .calendar-container iframe {
+    width: 100%;
+    height: 600px;
+    border: 0;
+  }
+
+  /* Mobile view threshold (screens 768px or narrower) */
+  @media screen and (max-width: 768px) {
+    .calendar-desktop {
+      display: none;
+    }
+    .calendar-mobile {
+      display: block;
+    }
+  }
+</style>
+
+<div class="calendar-container">
+  <!-- Desktop: Week View -->
+  <iframe 
+    class="calendar-desktop"
+    src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FIstanbul&mode=WEEK&showPrint=0&showCalendars=0&hl=en&src=YzQ4OTdhNTM4ZDY5YWFhOTllOGE5M2E2ZDMwODZmYTYwMmVlMzFiOTkzZTMwY2MxNzNiYzQyYjVjNGZlYWQwNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4udHVya2lzaCNob2xpZGF5QGdyb3VwLnYuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23d81b60&color=%230B8043" 
+    frameborder="0" 
+    scrolling="no">
+  </iframe>
+
+  <!-- Mobile: Schedule (AGENDA) View -->
+  <iframe 
+    class="calendar-mobile"
+    src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FIstanbul&mode=AGENDA&showPrint=0&showCalendars=0&hl=en&src=YzQ4OTdhNTM4ZDY5YWFhOTllOGE5M2E2ZDMwODZmYTYwMmVlMzFiOTkzZTMwY2MxNzNiYzQyYjVjNGZlYWQwNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4udHVya2lzaCNob2xpZGF5QGdyb3VwLnYuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23d81b60&color=%230B8043" 
     frameborder="0" 
     scrolling="no">
   </iframe>

@@ -40,4 +40,4 @@ Education
 
 Short bio
 ======
-Ekrem Ekici is born in 1996 in Muğla, Türkiye. He is married and father of one.
+Ekrem Ekici is born in Muğla, Türkiye. He is married and father of one.
