@@ -13,6 +13,7 @@ author_profile: true
   .no { color: #d32f2f; }
   /* Indented program sections */
   .program { margin: 1.5em 0 1.5em 1.5em; padding-left: 1em; border-left: 4px solid #52adc8; }
+  .program--phd { border-left-color: #e67e22; }
   .program h2 { margin-top: 0; text-align: left; }
   .program > :last-child { margin-bottom: 0; }
   @media (max-width: 600px) {
@@ -35,7 +36,7 @@ author_profile: true
 
 # Open positions
 
-Please contact me about current opportunities. See [Research](/portfolio/) and [Publications & Talks](/publications/) for our work.
+Please contact me at [ekrem.ekici@bogazici.edu.tr](mailto:ekrem.ekici@bogazici.edu.tr) about current opportunities. See [Research](/portfolio/) and [Publications & Talks](/publications/) for our work.
 
 {% comment %} Collapsible position template: to use it, delete this line and the "endcomment" line below.
 <details class="position">
@@ -84,12 +85,25 @@ On top of these, you should show a **support letter from my side** during your a
 
 <div class="program" markdown="1">
 
-## MSc or PhD in Mechanical Engineering (ME)
+## MSc in Mechanical Engineering (ME)
 
-| Program | Minimum GPA | ALES Quantitative | or GRE Quantitative | Quota |
-|:--|:-:|:-:|:-:|:-:|
-| [MSc](https://registration.bogazici.edu.tr/ais/program/31) | {{ adm.me_msc.gpa }} | {{ adm.me_msc.ales }} | {{ adm.me_msc.gre }} | {{ adm.me_msc.quota }} |
-| [PhD](https://registration.bogazici.edu.tr/ais/program/32) | {{ adm.me_phd.gpa }} | {{ adm.me_phd.ales }} | {{ adm.me_phd.gre }} | {{ adm.me_phd.quota }} |
+This program is a [Mechanical Enginering Masters program](https://registration.bogazici.edu.tr/ais/program/31) following criteria:
+
+| Minimum GPA | ALES Quantitative | or GRE Quantitative | Quota |
+|:-:|:-:|:-:|:-:|
+| {{ adm.me_msc.gpa }} | {{ adm.me_msc.ales }} | {{ adm.me_msc.gre }} | {{ adm.me_msc.quota }} |
+
+</div>
+
+<div class="program program--phd" markdown="1">
+
+## PhD in Mechanical Engineering (ME)
+
+This is a [Mechanical Engineering PhD program](https://registration.bogazici.edu.tr/ais/program/32)) with the minimum criteria below:
+
+| Minimum GPA | ALES Quantitative | or GRE Quantitative | Quota |
+|:-:|:-:|:-:|:-:|
+| {{ adm.me_phd.gpa }} | {{ adm.me_phd.ales }} | {{ adm.me_phd.gre }} | {{ adm.me_phd.quota }} |
 
 </div>
 
@@ -107,21 +121,23 @@ These are the dates for the {{ adm.term }} term:
 
 **I recommend double-checking the dates, scores and quotas on the official pages before you apply:**
 
-* [Mechanical Engineering (MSc and PhD)](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/Mechanical_Engineering)
-* [Computational Science and Engineering (MSc)](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/computational_science_and_Engineering)
+* [Dates for Mechanical Engineering (MSc and PhD)](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/Mechanical_Engineering)
+* [Dates for Computational Science and Engineering (MSc)](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/computational_science_and_Engineering)
 
 # How to apply
 
-1. **Email me** at [ekrem.ekici@bogazici.edu.tr](mailto:ekrem.ekici@bogazici.edu.tr) with the subject "MSc/PhD application – ME/CSE – Your name". Attach your CV and transcript, and describe in a short paragraph which topic interests you and why.
+1. **Email me** at [ekrem.ekici@bogazici.edu.tr](mailto:ekrem.ekici@bogazici.edu.tr) with your CV and transcript, and propose your research project.
 2. **Prepare your documents:**
+
+   **Ticked (<span class="yes">✓</span>)** ones are needed for the relevant program application.
 
    | Document | CSE (MSc) | ME (MSc) | ME (PhD) |
    |:--|:-:|:-:|:-:|
    | Official transcript | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
    | Diploma or expected-graduation letter | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | Exam scores (ALES or GRE) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
+   | Exam scores ([ALES](https://www.osym.gov.tr/Sayfa/SinavTakvimi) or GRE) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
    | Proof of English (BUEPT, IELTS, TOEFL or CAE) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | YDS, [e-TEP](https://www.osym.gov.tr/SinavGrubu/Index/1) or equivalent score (minimum 55) | <span class="no">✗</span> | <span class="no">✗</span> | <span class="yes">✓</span> |
+   | [YDS](https://www.osym.gov.tr/Sayfa/SinavTakvimi), [e-TEP](https://www.osym.gov.tr/SinavGrubu/Index/1) or equivalent score (minimum 55) | <span class="no">✗</span> | <span class="no">✗</span> | <span class="yes">✓</span> |
    | Two reference letters | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
    | Statement of purpose | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
    | Disciplinary record (for degrees from Türkiye only) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
@@ -138,7 +154,7 @@ These are the dates for the {{ adm.term }} term:
 
 International students are welcome. You apply through the same online system, within the same dates and with the same minimum criteria. The main differences are:
 
-* **Graduate exam:** you can submit GRE scores instead of ALES. They must be sent directly to Boğaziçi University (GRE code: 3205).
+* **Graduate exam:** you can submit GRE scores instead of [ALES](https://www.osym.gov.tr/Sayfa/SinavTakvimi). They must be sent directly to Boğaziçi University (GRE code: 3205).
 * **Degrees from abroad:** you need a certificate of recognition from the Turkish Council of Higher Education (YÖK). A disciplinary record is not required.
 * **English:** you need proof of English through TOEFL iBT, IELTS Academic, CAE or [BUEPT](https://yadyok.bogazici.edu.tr/en/pages/buept/2440).
 * **Application fee:** USD 10 per program for foreign nationals, excluding bank charges.
