@@ -1,0 +1,51 @@
+# Checks the university's admissions page every week. If the dates, scores or
+# quotas have changed, it opens a pull request. Nothing changes on the website
+# until that pull request is merged.
+name: Check admission dates
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays, 09:00 in Istanbul
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: update-admissions
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: update-admissions
+      BASE: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Read the admissions page
+        run: python3 scripts/update_admissions.py
+
+      - name: Open a pull request if something changed
+        run: |
+          if [ -z "$(git status --porcelain -- _data/admissions.json)" ]; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add _data/admissions.json
+          git commit -m "Update admission dates and criteria"
+          git push --force origin "$BRANCH"
+
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            echo "The open pull request has been updated."
+            exit 0
+          fi
+          gh pr create --base "$BASE" --head "$BRANCH" \
+            --title "Update admission dates and criteria" \
+            --body "The university's admissions page has changed. Please compare the new values in the **Files changed** tab with the [official page](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/Mechanical_Engineering), then merge to update the Positions page."

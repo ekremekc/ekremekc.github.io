@@ -1,0 +1,26 @@
+{
+  "term": "2026/2027 Spring",
+  "opens": "14 December 2026, 10:00",
+  "closes": "21 December 2026, 17:00",
+  "buept": "24 December 2026",
+  "exams": "25, 28, 29 December 2026",
+  "registration": "11 January 2027",
+  "cse_msc": {
+    "gpa": "2.25/4.00",
+    "ales": "70",
+    "gre": "153",
+    "quota": "15"
+  },
+  "me_msc": {
+    "gpa": "2.50/4.00",
+    "ales": "70",
+    "gre": "153",
+    "quota": "25"
+  },
+  "me_phd": {
+    "gpa": "3.00/4.00",
+    "ales": "70",
+    "gre": "153",
+    "quota": "10"
+  }
+}

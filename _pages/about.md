@@ -20,6 +20,10 @@ problems and we aim to expand the spectrum by solving problems for
 
 Please see [Research](https://ekremekc.github.io/portfolio/) page to find out what we do.
 
+# Join Us
+
+If you are interested in joining us as a graduate student, please see the [Positions](/positions/) page.
+
 # Diary
 
 <style>
@@ -80,7 +84,7 @@ Please see [Research](https://ekremekc.github.io/portfolio/) page to find out wh
   <!-- Desktop: Week View -->
   <iframe 
     class="calendar-desktop"
-    src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FIstanbul&mode=WEEK&showPrint=0&showCalendars=0&hl=en&src=YzQ4OTdhNTM4ZDY5YWFhOTllOGE5M2E2ZDMwODZmYTYwMmVlMzFiOTkzZTMwY2MxNzNiYzQyYjVjNGZlYWQwNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4udHVya2lzaCNob2xpZGF5QGdyb3VwLnYuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23d81b60&color=%230B8043" 
+    src="https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Europe%2FIstanbul&mode=WEEK&showPrint=0&showCalendars=0&hl=en&src=YzQ4OTdhNTM4ZDY5YWFhOTllOGE5M2E2ZDMwODZmYTYwMmVlMzFiOTkzZTMwY2MxNzNiYzQyYjVjNGZlYWQwNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4udHVya2lzaCNob2xpZGF5QGdyb3VwLnYuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23d81b60&color=%230B8043" 
     frameborder="0" 
     scrolling="no">
   </iframe>
@@ -88,7 +92,7 @@ Please see [Research](https://ekremekc.github.io/portfolio/) page to find out wh
   <!-- Mobile: Schedule (AGENDA) View -->
   <iframe 
     class="calendar-mobile"
-    src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FIstanbul&mode=AGENDA&showPrint=0&showCalendars=0&hl=en&src=YzQ4OTdhNTM4ZDY5YWFhOTllOGE5M2E2ZDMwODZmYTYwMmVlMzFiOTkzZTMwY2MxNzNiYzQyYjVjNGZlYWQwNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4udHVya2lzaCNob2xpZGF5QGdyb3VwLnYuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23d81b60&color=%230B8043" 
+    src="https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Europe%2FIstanbul&mode=AGENDA&showPrint=0&showCalendars=0&hl=en&src=YzQ4OTdhNTM4ZDY5YWFhOTllOGE5M2E2ZDMwODZmYTYwMmVlMzFiOTkzZTMwY2MxNzNiYzQyYjVjNGZlYWQwNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4udHVya2lzaCNob2xpZGF5QGdyb3VwLnYuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23d81b60&color=%230B8043" 
     frameborder="0" 
     scrolling="no">
   </iframe>

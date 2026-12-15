@@ -11,17 +11,64 @@ author_profile: true
   .yes, .no { font-size: 1.3em; font-weight: bold; }
   .yes { color: #2e9e44; }
   .no { color: #d32f2f; }
+  /* Indented program sections */
+  .program { margin: 1.5em 0 1.5em 1.5em; padding-left: 1em; border-left: 4px solid #52adc8; }
+  .program h2 { margin-top: 0; text-align: left; }
+  .program > :last-child { margin-bottom: 0; }
+  @media (max-width: 600px) {
+    .program { margin-left: 0; padding-left: 0.6em; }
+    .program th, .program td { padding-left: 0.25em; padding-right: 0.25em; }
+  }
+  /* Collapsible positions */
+  .position { margin: 1em 0; border: 1px solid var(--global-border-color); border-left: 4px solid #52adc8; border-radius: 4px; }
+  .position summary { padding: 0.75em 1em; cursor: pointer; text-align: left; }
+  .position summary:hover .position__title { text-decoration: underline; }
+  .position__title { font-weight: bold; }
+  .position__duration { display: block; margin-left: 1.1em; font-size: 0.8em; opacity: 0.8; }
+  .position__details { padding: 0.75em 1em; border-top: 1px solid var(--global-border-color); }
+  .position__details > :last-child { margin-bottom: 0; }
 </style>
 
 {% include toc %}
+
+{% assign adm = site.data.admissions %}
 
 # Open positions
 
 Please contact me about current opportunities. See [Research](/portfolio/) and [Publications & Talks](/publications/) for our work.
 
+{% comment %} Collapsible position template: to use it, delete this line and the "endcomment" line below.
+<details class="position">
+<summary><span class="position__title">[Example] PhD: Title of the position</span> <span class="position__duration">Duration: 4 years · Start: to be announced</span></summary>
+<div class="position__details" markdown="1">
+
+**About the project**
+
+Two or three sentences about the problem, why it matters and what the student will do.
+
+* **Program:** PhD in Mechanical Engineering
+* **Methods:** for example, finite element modelling and optimization
+* **Funding:** to be announced
+
+**What I am looking for**
+
+* Background or degree needed
+* Skills that would help, such as Python
+
+**How to apply**
+
+1. Email me at [ekrem.ekici@bogazici.edu.tr](mailto:ekrem.ekici@bogazici.edu.tr) with the position title in the subject. Attach your CV and transcript.
+2. If we agree to go ahead, apply to the program by **{{ adm.closes }}**, following the steps in [How to apply](#how-to-apply).
+
+</div>
+</details>
+{% endcomment %}
+
 # Graduate programs
 
-I am affiliated with 2 programs for MSc and 1 program for PhD as explained below. Quotas are for the whole program, not for my group.
+I am affiliated with 2 programs for MSc and 1 program for PhD as explained below. Scores and quotas are for the {{ adm.term }} term. Quotas are for the whole program, not for my group.
+
+<div class="program" markdown="1">
 
 ## MSc in Computational Science and Engineering (CSE)
 
@@ -29,21 +76,36 @@ This program is for Masters only (see the [program page](https://registration.bo
 
 | Minimum GPA | ALES Quantitative | or GRE Quantitative | Quota |
 |:-:|:-:|:-:|:-:|
-| 2.25/4.00 | 70 | 153 | 15 |
+| {{ adm.cse_msc.gpa }} | {{ adm.cse_msc.ales }} | {{ adm.cse_msc.gre }} | {{ adm.cse_msc.quota }} |
 
 On top of these, you should show a **support letter from my side** during your application. So we should agree on a plan about what we are going to do.
+
+</div>
+
+<div class="program" markdown="1">
 
 ## MSc or PhD in Mechanical Engineering (ME)
 
 | Program | Minimum GPA | ALES Quantitative | or GRE Quantitative | Quota |
 |:--|:-:|:-:|:-:|:-:|
-| [MSc](https://registration.bogazici.edu.tr/ais/program/31) | 2.50/4.00 | 70 | 153 | 25 |
-| [PhD](https://registration.bogazici.edu.tr/ais/program/32) | 3.00/4.00 | 70 | 153 | 10 |
+| [MSc](https://registration.bogazici.edu.tr/ais/program/31) | {{ adm.me_msc.gpa }} | {{ adm.me_msc.ales }} | {{ adm.me_msc.gre }} | {{ adm.me_msc.quota }} |
+| [PhD](https://registration.bogazici.edu.tr/ais/program/32) | {{ adm.me_phd.gpa }} | {{ adm.me_phd.ales }} | {{ adm.me_phd.gre }} | {{ adm.me_phd.quota }} |
 
+</div>
 
 # Key dates
 
-See the official pages for current application, exam and registration dates:
+These are the dates for the {{ adm.term }} term:
+
+| Step | Date |
+|:--|:--|
+| Online applications open | {{ adm.opens }} |
+| Online applications close | {{ adm.closes }} |
+| BUEPT English exam | {{ adm.buept }} |
+| Program exams and interviews | {{ adm.exams }} |
+| Registration (primary list) | {{ adm.registration }} |
+
+**I recommend double-checking the dates, scores and quotas on the official pages before you apply:**
 
 * [Mechanical Engineering (MSc and PhD)](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/Mechanical_Engineering)
 * [Computational Science and Engineering (MSc)](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/computational_science_and_Engineering)
