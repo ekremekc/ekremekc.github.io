@@ -8,7 +8,7 @@ date: 2026-11-03
 location: "Istanbul, Turkiye"
 ---
 
-I am teaching ME48D in Mechanical Engineering Department in Bogazici University. We cover an introduction to the physics and engineering of sound. Generation, propagation, and measurement of linear acoustic waves; acoustic impedance, intensity, and energy; reflection and transmission at interfaces; simple sources and radiation; resonators, ducts, and room acoustics; sound transmission through partitions; and an introduction to numerical methods for acoustic problems. Analytical theory is paired with hands-on computation in Python and with in-class audio and physical demonstrations.
+I teach ME48D in Mechanical Engineering Department in Bogazici University. We cover an introduction to the physics and engineering of sound. Generation, propagation, and measurement of linear acoustic waves; acoustic impedance, intensity, and energy; reflection and transmission at interfaces; simple sources and radiation; resonators, ducts, and room acoustics; sound transmission through partitions; and an introduction to numerical methods for acoustic problems. Analytical theory is paired with hands-on computation in Python and with in-class audio and physical demonstrations.
 
 **Topics**
 
