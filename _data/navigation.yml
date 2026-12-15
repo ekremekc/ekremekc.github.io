@@ -17,14 +17,14 @@ main:
   - title: "Research"
     url: /portfolio/
 
-  - title: "Publications"
+  - title: "Publications & Talks"
     url: /publications/
-
-  - title: "Talks"
-    url: /talks/   
 
   - title: "Teaching"
     url: /teaching/    
         
+  - title: "Positions"
+    url: /positions/
+
   - title: "Useful"
     url: /useful/

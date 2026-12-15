@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Publications"
+title: "Publications & Talks"
 permalink: /publications/
 author_profile: true
 ---
@@ -32,5 +32,7 @@ author_profile: true
   {% endfor %}
 {% endif %}
 
-
-
+<h2>Talks and Presentations</h2><hr />
+{% for post in site.talks reversed %}
+  {% include archive-single-talk.html %}
+{% endfor %}
