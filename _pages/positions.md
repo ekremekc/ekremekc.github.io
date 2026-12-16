@@ -75,7 +75,7 @@ I am affiliated with 2 programs for MSc and 1 program for PhD as explained below
 
 This program is for Masters only (see the [program page](https://registration.bogazici.edu.tr/ais/program/225)). It has the following criteria:
 
-| Minimum GPA | ALES Quantitative | or GRE Quantitative | Quota |
+| Min. GPA | Min. ALES | or Min. GRE | Quota |
 |:-:|:-:|:-:|:-:|
 | {{ adm.cse_msc.gpa }} | {{ adm.cse_msc.ales }} | {{ adm.cse_msc.gre }} | {{ adm.cse_msc.quota }} |
 
@@ -87,9 +87,9 @@ On top of these, you should show a **support letter from my side** during your a
 
 ## MSc in Mechanical Engineering (ME)
 
-This program is a [Mechanical Enginering Masters program](https://registration.bogazici.edu.tr/ais/program/31) following criteria:
+This program is a [Mechanical Engineering Masters program](https://registration.bogazici.edu.tr/ais/program/31) with the following criteria:
 
-| Minimum GPA | ALES Quantitative | or GRE Quantitative | Quota |
+| Min. GPA | Min. ALES | or Min. GRE | Quota |
 |:-:|:-:|:-:|:-:|
 | {{ adm.me_msc.gpa }} | {{ adm.me_msc.ales }} | {{ adm.me_msc.gre }} | {{ adm.me_msc.quota }} |
 
@@ -99,9 +99,9 @@ This program is a [Mechanical Enginering Masters program](https://registration.b
 
 ## PhD in Mechanical Engineering (ME)
 
-This is a [Mechanical Engineering PhD program](https://registration.bogazici.edu.tr/ais/program/32)) with the minimum criteria below:
+This is a [Mechanical Engineering PhD program](https://registration.bogazici.edu.tr/ais/program/32) with the minimum criteria below:
 
-| Minimum GPA | ALES Quantitative | or GRE Quantitative | Quota |
+| Min. GPA | Min. ALES | or Min. GRE | Quota |
 |:-:|:-:|:-:|:-:|
 | {{ adm.me_phd.gpa }} | {{ adm.me_phd.ales }} | {{ adm.me_phd.gre }} | {{ adm.me_phd.quota }} |
 
@@ -154,11 +154,11 @@ These are the dates for the {{ adm.term }} term:
 
 International students are welcome. You apply through the same online system, within the same dates and with the same minimum criteria. The main differences are:
 
-* **Graduate exam:** you can submit GRE scores instead of [ALES](https://www.osym.gov.tr/Sayfa/SinavTakvimi). They must be sent directly to Boğaziçi University (GRE code: 3205).
+* **Graduate exam:** you can submit GRE scores instead of ALES. They must be sent directly to Boğaziçi University (GRE code: 3205).
 * **Degrees from abroad:** you need a certificate of recognition from the Turkish Council of Higher Education (YÖK). A disciplinary record is not required.
-* **English:** you need proof of English through TOEFL iBT, IELTS Academic, CAE or [BUEPT](https://yadyok.bogazici.edu.tr/en/pages/buept/2440).
+* **English:** you need proof of English through TOEFL iBT, IELTS Academic, CAE or [BUEPT](https://yadyok.bogazici.edu.tr/en/pages/buept/2440). For the PhD, you also need at least 55 in [YDS](https://www.osym.gov.tr/SinavGrubu/Index/7), [e-YDS](https://www.osym.gov.tr/elektronik-yabanci-dil-sinavi-eyds), [YÖKDİL](https://www.osym.gov.tr/SinavGrubu/Index/12) or [e-TEP](https://www.osym.gov.tr/SinavGrubu/Index/1), in a language other than your mother tongue. An equivalent score in a test such as TOEFL iBT or CAE is also accepted. IELTS and BUEPT do not count for this requirement. See the [ÖSYM exam calendar](https://www.osym.gov.tr/Sayfa/SinavTakvimi) for the exam dates.
 * **Application fee:** USD 10 per program for foreign nationals, excluding bank charges.
-* **Tuition fees:** will be updated.
+* **Tuition fees:** USD 300 per semester for foreign nationals, excluding bank charges. See [Tuition and Fees](https://ogrenciler.bogazici.edu.tr/en/pages/tuition-and-fees/8078) page for further information.
 * **After admission:** see the university's pages on [visas](https://intl.bogazici.edu.tr/en/pages/visa/11491) and [residence permits](https://intl.bogazici.edu.tr/en/pages/the-student-residence-permit/11494). You need a residence permit to stay longer than 90 days.
 
 For questions about documents or registration, please contact [globalstudents@bogazici.edu.tr](mailto:globalstudents@bogazici.edu.tr).
