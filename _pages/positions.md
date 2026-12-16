@@ -5,6 +5,8 @@ author_profile: true
 ---
 
 <style>
+  /* Keep headings below the fixed menu bar when a section link is opened */
+  .page__content h1, .page__content h2, #minimum-english-scores { scroll-margin-top: 80px; }
   /* Full-width table of contents on this page */
   .sidebar__right { float: none; width: 100%; margin-left: 0; }
   /* Ticks and crosses in the documents table */
@@ -143,6 +145,14 @@ These are the dates for the {{ adm.term }} term:
    | Disciplinary record (for degrees from Türkiye only) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
    | Support letter from me | <span class="yes">✓</span> | <span class="no">✗</span> | <span class="no">✗</span> |
 
+   **Minimum English scores** (one of these):
+   {: #minimum-english-scores}
+
+   * **BUEPT:** C
+   * **TOEFL iBT:** 4.5 overall, and 4.5 in each of Reading, Listening, Speaking and Writing
+   * **IELTS Academic:** 6.5 overall, and 6.5 in Academic Writing
+   * **CAE:** C
+
    See the [official list](https://adaylar.bogazici.edu.tr/en-EN/Page/ApplicationDocuments/Graduate) for details and exemptions.
 3. **Apply** through the [university's online system](https://registration.bogazici.edu.tr/BUIS/BUISAPPS/GradApplication.aspx).
 4. **Attend the program's exam or interview.**
@@ -156,7 +166,18 @@ International students are welcome. You apply through the same online system, wi
 
 * **Graduate exam:** you can submit GRE scores instead of ALES. They must be sent directly to Boğaziçi University (GRE code: 3205).
 * **Degrees from abroad:** you need a certificate of recognition from the Turkish Council of Higher Education (YÖK). A disciplinary record is not required.
-* **English:** you need proof of English through TOEFL iBT, IELTS Academic, CAE or [BUEPT](https://yadyok.bogazici.edu.tr/en/pages/buept/2440). For the PhD, you also need at least 55 in [YDS](https://www.osym.gov.tr/SinavGrubu/Index/7), [e-YDS](https://www.osym.gov.tr/elektronik-yabanci-dil-sinavi-eyds), [YÖKDİL](https://www.osym.gov.tr/SinavGrubu/Index/12) or [e-TEP](https://www.osym.gov.tr/SinavGrubu/Index/1), in a language other than your mother tongue. An equivalent score in a test such as TOEFL iBT or CAE is also accepted. IELTS and BUEPT do not count for this requirement. See the [ÖSYM exam calendar](https://www.osym.gov.tr/Sayfa/SinavTakvimi) for the exam dates.
+* **English:** for the MSc, you need one exam ticked under "Proof of English" in the table below (see the [minimum scores](#minimum-english-scores)). For the PhD, you need a tick in both columns, from one exam or two. **If you are applying for the PhD, I strongly recommend taking TOEFL iBT or CAE**, because a high enough score can meet both.
+
+  | Exam | Proof of English (MSc and PhD) | YDS 55 or equivalent (PhD only) |
+  |:--|:-:|:-:|
+  | TOEFL iBT, taken at a test center (Home Edition is not accepted) | <span class="yes">✓</span> | <span class="yes">✓</span> |
+  | CAE | <span class="yes">✓</span> | <span class="yes">✓</span> |
+  | IELTS Academic | <span class="yes">✓</span> | <span class="no">✗</span> |
+  | [BUEPT](https://yadyok.bogazici.edu.tr/en/pages/buept/2440) | <span class="yes">✓</span> | <span class="no">✗</span> |
+  | [YDS](https://www.osym.gov.tr/SinavGrubu/Index/7), [e-YDS](https://www.osym.gov.tr/elektronik-yabanci-dil-sinavi-eyds), [YÖKDİL](https://www.osym.gov.tr/SinavGrubu/Index/12) or [e-TEP](https://www.osym.gov.tr/SinavGrubu/Index/1), in a language other than your mother tongue | <span class="no">✗</span> | <span class="yes">✓</span> |
+
+  See the [ÖSYM exam calendar](https://www.osym.gov.tr/Sayfa/SinavTakvimi) for YDS, e-YDS, YÖKDİL and e-TEP dates.
+
 * **Application fee:** USD 10 per program for foreign nationals, excluding bank charges.
 * **Tuition fees:** USD 300 per semester for foreign nationals, excluding bank charges. See [Tuition and Fees](https://ogrenciler.bogazici.edu.tr/en/pages/tuition-and-fees/8078) page for further information.
 * **After admission:** see the university's pages on [visas](https://intl.bogazici.edu.tr/en/pages/visa/11491) and [residence permits](https://intl.bogazici.edu.tr/en/pages/the-student-residence-permit/11494). You need a residence permit to stay longer than 90 days.
