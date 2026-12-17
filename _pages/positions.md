@@ -6,22 +6,14 @@ author_profile: true
 
 <style>
   /* Keep headings below the fixed menu bar when a section link is opened */
-  .page__content h1, .page__content h2, #minimum-english-scores { scroll-margin-top: 80px; }
-  /* Full-width table of contents on this page */
-  .sidebar__right { float: none; width: 100%; margin-left: 0; }
-  /* Ticks and crosses in the documents table */
+  .page__content h1, .position { scroll-margin-top: 80px; }
+  /* Ticks and crosses */
   .yes, .no { font-size: 1.3em; font-weight: bold; }
   .yes { color: #2e9e44; }
   .no { color: #d32f2f; }
-  /* Indented program sections */
-  .program { margin: 1.5em 0 1.5em 1.5em; padding-left: 1em; border-left: 4px solid #52adc8; }
-  .program--phd { border-left-color: #e67e22; }
-  .program h2 { margin-top: 0; text-align: left; }
-  .program > :last-child { margin-bottom: 0; }
-  @media (max-width: 600px) {
-    .program { margin-left: 0; padding-left: 0.6em; }
-    .program th, .program td { padding-left: 0.25em; padding-right: 0.25em; }
-  }
+  /* Programs table: blue line above the MSc columns, orange above the PhD column */
+  .programs th:not(:first-child) { border-top: 4px solid #52adc8; }
+  .programs th:last-child { border-top-color: #e67e22; }
   /* Collapsible positions */
   .position { margin: 1em 0; border: 1px solid var(--global-border-color); border-left: 4px solid #52adc8; border-radius: 4px; }
   .position summary { padding: 0.75em 1em; cursor: pointer; text-align: left; }
@@ -32,13 +24,13 @@ author_profile: true
   .position__details > :last-child { margin-bottom: 0; }
 </style>
 
-{% include toc %}
-
 {% assign adm = site.data.admissions %}
+
+I supervise MSc and PhD students in Mechanical Engineering (ME), and MSc students in Computational Science and Engineering (CSE), at Boğaziçi University. This page covers open positions, programs, key dates and how to apply.
 
 # Open positions
 
-Please contact me at [ekrem.ekici@bogazici.edu.tr](mailto:ekrem.ekici@bogazici.edu.tr) about current opportunities. See [Research](/portfolio/) and [Publications & Talks](/publications/) for our work.
+Please contact me at [ekrem.ekici@bogazici.edu.tr](mailto:ekrem.ekici@bogazici.edu.tr) about current opportunities.
 
 {% comment %} Collapsible position template: to use it, delete this line and the "endcomment" line below.
 <details class="position">
@@ -69,51 +61,50 @@ Two or three sentences about the problem, why it matters and what the student wi
 
 # Graduate programs
 
-I am affiliated with 2 programs for MSc and 1 program for PhD as explained below. Scores and quotas are for the {{ adm.term }} term. Quotas are for the whole program, not for my group.
+<div class="programs" markdown="1">
 
-<div class="program" markdown="1">
-
-## MSc in Computational Science and Engineering (CSE)
-
-This program is for Masters only (see the [program page](https://registration.bogazici.edu.tr/ais/program/225)). It has the following criteria:
-
-| Min. GPA | Min. ALES | or Min. GRE | Quota |
-|:-:|:-:|:-:|:-:|
-| {{ adm.cse_msc.gpa }} | {{ adm.cse_msc.ales }} | {{ adm.cse_msc.gre }} | {{ adm.cse_msc.quota }} |
-
-On top of these, you should show a **support letter from my side** during your application. So we should agree on a plan about what we are going to do.
-
-</div>
-
-<div class="program" markdown="1">
-
-## MSc in Mechanical Engineering (ME)
-
-This program is a [Mechanical Engineering Masters program](https://registration.bogazici.edu.tr/ais/program/31) with the following criteria:
-
-| Min. GPA | Min. ALES | or Min. GRE | Quota |
-|:-:|:-:|:-:|:-:|
-| {{ adm.me_msc.gpa }} | {{ adm.me_msc.ales }} | {{ adm.me_msc.gre }} | {{ adm.me_msc.quota }} |
+| | [MSc in CSE](https://registration.bogazici.edu.tr/ais/program/225) | [MSc in ME](https://registration.bogazici.edu.tr/ais/program/31) | [PhD in ME](https://registration.bogazici.edu.tr/ais/program/32) |
+|:--|:-:|:-:|:-:|
+| Quota | {{ adm.cse_msc.quota }} | {{ adm.me_msc.quota }} | {{ adm.me_phd.quota }} |
+| Minimum GPA | {{ adm.cse_msc.gpa }} | {{ adm.me_msc.gpa }} | {{ adm.me_phd.gpa }} |
+| Minimum [ALES](https://www.osym.gov.tr/Sayfa/SinavTakvimi) or GRE | ALES {{ adm.cse_msc.ales }} or GRE {{ adm.cse_msc.gre }} | ALES {{ adm.me_msc.ales }} or GRE {{ adm.me_msc.gre }} | ALES {{ adm.me_phd.ales }} or GRE {{ adm.me_phd.gre }} |
+| [Proof of English](#english-requirements) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
+| [YDS 55 or equivalent](#english-requirements) | <span class="no">✗</span> | <span class="no">✗</span> | <span class="yes">✓</span> |
+| Official transcript | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
+| Diploma or expected-graduation letter | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
+| Two reference letters | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
+| Statement of purpose | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
+| Disciplinary record (for degrees from Türkiye only) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
+| Support letter from me | <span class="yes">✓</span>\* | <span class="no">✗</span> | <span class="no">✗</span> |
 
 </div>
 
-<div class="program program--phd" markdown="1">
+\* Please **contact me first** for the support letter. Quotas are for the whole program, not for my group. See the [official list](https://adaylar.bogazici.edu.tr/en-EN/Page/ApplicationDocuments/Graduate) for document details and exemptions.
 
-## PhD in Mechanical Engineering (ME)
+<details class="position" id="english-requirements">
+<summary><span class="position__title">English requirements</span></summary>
+<div class="position__details" markdown="1">
 
-This is a [Mechanical Engineering PhD program](https://registration.bogazici.edu.tr/ais/program/32) with the minimum criteria below:
+For the MSc, you need one minimum score from the "Proof of English" column. For the PhD, you need to meet both columns, with one exam or two.
 
-| Min. GPA | Min. ALES | or Min. GRE | Quota |
-|:-:|:-:|:-:|:-:|
-| {{ adm.me_phd.gpa }} | {{ adm.me_phd.ales }} | {{ adm.me_phd.gre }} | {{ adm.me_phd.quota }} |
+| Exam | Proof of English (MSc and PhD) | YDS 55 or equivalent (PhD only) |
+|:--|:-:|:-:|
+| TOEFL iBT, taken at a test center (Home Edition is not accepted) | 4.5 overall and in each section | <span class="yes">✓</span> |
+| CAE | C | <span class="yes">✓</span> |
+| IELTS Academic | 6.5 overall and in writing | <span class="no">✗</span> |
+| [BUEPT](https://yadyok.bogazici.edu.tr/en/pages/buept/2440) | C | <span class="no">✗</span> |
+| [YDS](https://www.osym.gov.tr/SinavGrubu/Index/7), [e-YDS](https://www.osym.gov.tr/elektronik-yabanci-dil-sinavi-eyds), [YÖKDİL](https://www.osym.gov.tr/SinavGrubu/Index/12) or [e-TEP](https://www.osym.gov.tr/SinavGrubu/Index/1) | <span class="no">✗</span> | <span class="yes">✓</span> |
+
+**International PhD applicants:** I strongly recommend taking TOEFL iBT or CAE, because a high enough score can meet both. YDS, e-YDS, YÖKDİL and e-TEP must be in a language other than your mother tongue.
+
+See the [ÖSYM exam calendar](https://www.osym.gov.tr/Sayfa/SinavTakvimi) for YDS, e-YDS, YÖKDİL and e-TEP dates.
 
 </div>
+</details>
 
 # Key dates
 
-These are the dates for the {{ adm.term }} term:
-
-| Step | Date |
+| {{ adm.term }} | Date |
 |:--|:--|
 | Online applications open | {{ adm.opens }} |
 | Online applications close | {{ adm.closes }} |
@@ -121,65 +112,46 @@ These are the dates for the {{ adm.term }} term:
 | Program exams and interviews | {{ adm.exams }} |
 | Registration (primary list) | {{ adm.registration }} |
 
-**I recommend double-checking the dates, scores and quotas on the official pages before you apply:**
-
-* [Dates for Mechanical Engineering (MSc and PhD)](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/Mechanical_Engineering)
-* [Dates for Computational Science and Engineering (MSc)](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/computational_science_and_Engineering)
+**Please double-check on the official pages:** [ME](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/Mechanical_Engineering), [CSE](https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/Graduate/computational_science_and_Engineering).
 
 # How to apply
 
-1. **Email me** at [ekrem.ekici@bogazici.edu.tr](mailto:ekrem.ekici@bogazici.edu.tr) with your CV and transcript, and propose your research project.
-2. **Prepare your documents:**
-
-   **Ticked (<span class="yes">✓</span>)** ones are needed for the relevant program application.
-
-   | Document | CSE (MSc) | ME (MSc) | ME (PhD) |
-   |:--|:-:|:-:|:-:|
-   | Official transcript | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | Diploma or expected-graduation letter | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | Exam scores ([ALES](https://www.osym.gov.tr/Sayfa/SinavTakvimi) or GRE) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | Proof of English (BUEPT, IELTS, TOEFL or CAE) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | [YDS](https://www.osym.gov.tr/Sayfa/SinavTakvimi), [e-TEP](https://www.osym.gov.tr/SinavGrubu/Index/1) or equivalent score (minimum 55) | <span class="no">✗</span> | <span class="no">✗</span> | <span class="yes">✓</span> |
-   | Two reference letters | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | Statement of purpose | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | Disciplinary record (for degrees from Türkiye only) | <span class="yes">✓</span> | <span class="yes">✓</span> | <span class="yes">✓</span> |
-   | Support letter from me | <span class="yes">✓</span> | <span class="no">✗</span> | <span class="no">✗</span> |
-
-   **Minimum English scores** (one of these):
-   {: #minimum-english-scores}
-
-   * **BUEPT:** C
-   * **TOEFL iBT:** 4.5 overall, and 4.5 in each of Reading, Listening, Speaking and Writing
-   * **IELTS Academic:** 6.5 overall, and 6.5 in Academic Writing
-   * **CAE:** C
-
-   See the [official list](https://adaylar.bogazici.edu.tr/en-EN/Page/ApplicationDocuments/Graduate) for details and exemptions.
+1. **Email me** your CV and transcript, and propose your research project.
+2. **Prepare your documents** (see the [table above](#graduate-programs)).
 3. **Apply** through the [university's online system](https://registration.bogazici.edu.tr/BUIS/BUISAPPS/GradApplication.aspx).
-4. **Attend the program's exam or interview.**
+4. **Attend** the program's exam or interview.
 
 # International Students
 
 **I am still drafting this section, so the information below may change.**
 {: style="color: #d32f2f;"}
 
-International students are welcome. You apply through the same online system, within the same dates and with the same minimum criteria. The main differences are:
+International students are welcome. The online system, dates and minimum criteria are the same.
 
-* **Graduate exam:** you can submit GRE scores instead of ALES. They must be sent directly to Boğaziçi University (GRE code: 3205).
-* **Degrees from abroad:** you need a certificate of recognition from the Turkish Council of Higher Education (YÖK). A disciplinary record is not required.
-* **English:** for the MSc, you need one exam ticked under "Proof of English" in the table below (see the [minimum scores](#minimum-english-scores)). For the PhD, you need a tick in both columns, from one exam or two. **If you are applying for the PhD, I strongly recommend taking TOEFL iBT or CAE**, because a high enough score can meet both.
+<details class="position">
+<summary><span class="position__title">What is different for international students</span></summary>
+<div class="position__details" markdown="1">
 
-  | Exam | Proof of English (MSc and PhD) | YDS 55 or equivalent (PhD only) |
-  |:--|:-:|:-:|
-  | TOEFL iBT, taken at a test center (Home Edition is not accepted) | <span class="yes">✓</span> | <span class="yes">✓</span> |
-  | CAE | <span class="yes">✓</span> | <span class="yes">✓</span> |
-  | IELTS Academic | <span class="yes">✓</span> | <span class="no">✗</span> |
-  | [BUEPT](https://yadyok.bogazici.edu.tr/en/pages/buept/2440) | <span class="yes">✓</span> | <span class="no">✗</span> |
-  | [YDS](https://www.osym.gov.tr/SinavGrubu/Index/7), [e-YDS](https://www.osym.gov.tr/elektronik-yabanci-dil-sinavi-eyds), [YÖKDİL](https://www.osym.gov.tr/SinavGrubu/Index/12) or [e-TEP](https://www.osym.gov.tr/SinavGrubu/Index/1), in a language other than your mother tongue | <span class="no">✗</span> | <span class="yes">✓</span> |
+* **Graduate exam:** GRE is accepted instead of ALES. Scores must be sent directly to Boğaziçi University (code: 3205).
+* **Degrees from abroad:** you need a certificate of recognition from the Turkish Council of Higher Education (YÖK), but no disciplinary record.
+* **English:** see [English requirements](#english-requirements) above, especially for the PhD.
+* **Application fee:** USD 10 per program, excluding bank charges.
+* **Tuition:** USD 300 per semester, excluding bank charges (see [Tuition and Fees](https://ogrenciler.bogazici.edu.tr/en/pages/tuition-and-fees/8078)).
+* **After admission:** see the pages on [visas](https://intl.bogazici.edu.tr/en/pages/visa/11491) and [residence permits](https://intl.bogazici.edu.tr/en/pages/the-student-residence-permit/11494). You need a permit to stay longer than 90 days.
+* **Questions:** [globalstudents@bogazici.edu.tr](mailto:globalstudents@bogazici.edu.tr)
 
-  See the [ÖSYM exam calendar](https://www.osym.gov.tr/Sayfa/SinavTakvimi) for YDS, e-YDS, YÖKDİL and e-TEP dates.
+</div>
+</details>
 
-* **Application fee:** USD 10 per program for foreign nationals, excluding bank charges.
-* **Tuition fees:** USD 300 per semester for foreign nationals, excluding bank charges. See [Tuition and Fees](https://ogrenciler.bogazici.edu.tr/en/pages/tuition-and-fees/8078) page for further information.
-* **After admission:** see the university's pages on [visas](https://intl.bogazici.edu.tr/en/pages/visa/11491) and [residence permits](https://intl.bogazici.edu.tr/en/pages/the-student-residence-permit/11494). You need a residence permit to stay longer than 90 days.
-
-For questions about documents or registration, please contact [globalstudents@bogazici.edu.tr](mailto:globalstudents@bogazici.edu.tr).
+<script>
+  // Open a collapsed pane when a link points to it
+  function openLinkedPane() {
+    var pane = document.getElementById(location.hash.slice(1));
+    if (pane && pane.tagName === "DETAILS") { pane.open = true; }
+  }
+  window.addEventListener("hashchange", openLinkedPane);
+  document.querySelectorAll('a[href="#english-requirements"]').forEach(function (link) {
+    link.addEventListener("click", function () { document.getElementById("english-requirements").open = true; });
+  });
+  openLinkedPane();
+</script>
