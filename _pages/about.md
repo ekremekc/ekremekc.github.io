@@ -7,18 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-We believe that most of the static engineering problems can be tackled by changing two main system features; geometry and/or material. We aim to be expert for the former and we collaborate for the latter. By combining these two, we aim to propose scientific, well-grounded understandings using [open source software (OSS)](https://en.wikipedia.org/wiki/Open-source_software). With the static behaviour well-studied, we then further explore dynamic effects of the operating parameters on the system, incorporate their effects, and optimize for the given objective. This approach is worked well so far for
+We believe that most of the static engineering problems can be tackled by changing two main system features; geometry and/or material. By combining these two, we aim to propose scientific, well-grounded understandings. With the static behaviour well-studied, we then further explore dynamic effects of the operating parameters on the system, incorporate their effects, and optimize for the given objective. We mostly work on acoustics and its applications in
 
-* acoustics/thermoacoustics
-* heat transfer
-* biomedicals
+* thermoacoustics (gas turbine combustors, jet engines)
+* bioacoustics (ear canal acoustics)
+* propeller optimization (noise reduction while maximizing the thrust)
+* metamaterials (sound absorption)
 
-problems and we aim to expand the spectrum by solving problems for
-
-* structures
-* fluids
-
-Please see [Research](https://ekremekc.github.io/portfolio/) page to find out what we do.
+We aim to be expert for the geometry/topology optimization and we collaborate for the material selection/development. Please see [Research](https://ekremekc.github.io/portfolio/) page to find out what we do.
 
 # Join Us
 

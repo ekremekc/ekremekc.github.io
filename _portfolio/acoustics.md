@@ -18,6 +18,15 @@ Ear canal acoustics
 =========
 <br/><img src='/images/projects/roadwork.gif' width='300' style='border:1px solid #000000'>
 
+Metamaterials
+=========
+<br/><img src='/images/projects/acoustics/impedance_tube.jpg' width='600' style='border:1px solid #000000'>
+
+We developed a framework to model and verify Kresling origami inspired acoustic metamaterial. I have mostly done the numerical work and some impedance tube measurements. To find out more, the framework paper is below:
+* [Design, experimental characterization, and modelling of Kresling spring-inspired porous acoustic structures](https://doi.org/10.1016/j.jmrt.2026.11.087)
+
+
+
 Useful resources
 =========
 
